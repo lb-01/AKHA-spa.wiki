@@ -15,3 +15,4 @@ The production environment is hosted via GitHub Pages in a separate repository, 
 ## Noter til mig
 - Man kan lave en secret-scanning i Github
 - Run 'black .' og 'lint .'
+Flemmings mail: flemmingjaeger@gmail.com
