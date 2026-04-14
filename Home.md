@@ -11,3 +11,7 @@ The staging environment is hosted via GitHub Pages in the same repository as the
 ## Production
 
 The production environment is hosted via GitHub Pages in a separate repository, created with the specific purpose of hosting the production site.
+
+## Noter til mig
+- Man kan lave en secret-scanning i Github
+- Run 'black .' og 'lint .'
